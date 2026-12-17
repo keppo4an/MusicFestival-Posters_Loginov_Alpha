@@ -1,0 +1,12 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# User feedback and local files
+feedback.jsonl
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

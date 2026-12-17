@@ -1,0 +1,5 @@
+# Версии проверены для alpha-проекта MusicFestival Posters.
+gradio==6.5.1
+scikit-learn==1.8.0
+numpy==2.3.5
+Pillow==12.3.0
